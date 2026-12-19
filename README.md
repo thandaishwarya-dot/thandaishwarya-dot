@@ -9,7 +9,7 @@ Javascript
 Git&Github
 
 Email:thandaishwarya@gmail.com
-# My First GitHub Project
+
 
 Hello! I'm Thanda Ishwarya.
 
